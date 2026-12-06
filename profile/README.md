@@ -17,13 +17,6 @@ Ayudamos a las empresas de crédito a convertir los datos de su operación en de
 - **Operación:** capacidades para gestionar líneas, cobranza y campañas.
 - **Agentes de IA:** atención, verificación y cobranza con escalamiento a personas cuando hace falta.
 
-## Repositorios de SORA-AI-COL
-
-Listado sincronizado desde la organización SORA-AI-COL:
-
-<!-- REPOSITORIES:START -->
-No se encontraron repositorios para esta ejecución.
-<!-- REPOSITORIES:END -->
 
 ## Contacto
 
